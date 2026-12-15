@@ -7,6 +7,7 @@
     "version": "0.1.1",
     "author": "panamatsu",
     "description": "Moves the project tabs out of the window header into a Projects panel on the browser side, as a vertical list of Bitwig's own tabs, with New, Browse and the recent projects",
+    "homepage": "https://github.com/panamatsu/project-tabs-panel",
     "documentation": "readme"
   },
   "built_against": {
