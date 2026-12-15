@@ -1,4 +1,8 @@
+
+
+
 # Panel: Project Tabs
+https://github.com/user-attachments/assets/a3ab9466-79e9-4b0b-9863-5c2c88dc4f53
 
 Moves the project tabs out of the window header into a **Projects** panel on the browser side. Its button sits in the bottom bar with the browser side's buttons.
 
