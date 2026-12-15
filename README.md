@@ -13,4 +13,4 @@ The panel has two sections, each in its own box and with its own scrolling:
 
 The window header no longer shows the tab strip, so it stays one line high however many projects are open.
 
-Requires Framework: Interface (panel-management-framework) 0.4.0-dev.14 or later. Built against Bitwig 6.1.4. Restart Bitwig after installing.
+Requires Framework: Interface (panel-management-framework) 0.3.0-dev.8 or later (included in Patchbay). Built against Bitwig 6.1.4. Restart Bitwig after installing.

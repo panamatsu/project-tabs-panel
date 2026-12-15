@@ -4,7 +4,7 @@
     "id": "project-tabs-panel",
     "name": "Panel: Project Tabs",
     "area": "Panel",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "panamatsu",
     "description": "Moves the project tabs out of the window header into a Projects panel on the browser side, as a vertical list of Bitwig's own tabs, with New, Browse and the recent projects",
     "documentation": "readme"
@@ -15,7 +15,7 @@
     "architecture": "x64"
   },
   "requires": [
-    { "id": "panel-management-framework", "min_version": "0.4.0-dev.14" }
+    { "id": "panel-management-framework", "min_version": "0.3.0-dev.8" }
   ],
   "resources": {
     "readme": { "kind": "file", "path": "README.md", "media_type": "text/markdown" },
